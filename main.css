@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+.container{
+    max-width: 1200px;
+    margin: 60px auto;
+}
+.img__mers{
+    width: 170px;
+}
+.img__bmw{
+    width: 140px;
+}
+.mers{
+    display: flex;
+    align-items: center;
+}
+h1{
+    color: white;
+}
+.bmw{
+    display: flex;
+    align-items: center;
+}
+.header__nav p{
+    display: none;
+}
+.header__nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+.p1{
+    color: white;
+    text-transform: uppercase;
+}
+body{
+    background: linear-gradient(135deg, #0f0f0f, #2b2b2b);
+}
+.p2{
+    color: white;
+}
+
+@media (max-width: 830px){
+    .bmw{
+        display: none;
+    }
+    .container{
+        padding: 10px 110px;
+    }
+
+    .header__nav h2{
+        display: none;
+    }
+
+    .header__nav p{
+        display: block;
+        width: 300px;
+    }
+    .header__nav h3{
+        display: none;
+    } 
+}
+
+@media (max-width:540px){
+    .bmw{
+        display: none;
+    }
+    .header__nav p {
+        display: none;
+    }
+
+    .header__nav h3{
+        display: block;
+    }
+    .container{
+        padding: 0 60px;
+    }
+}
